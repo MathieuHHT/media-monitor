@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "'มะพร้าวทะเลทราย' ไม้ประดับสุดว้าว! สวนธเนศ จ.ลพบุรี | เรื่องเด็ดเอ็ดตะโร | 30 พ.ย.69 (3/4) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zQXREYzV2c1hmbmtBd1FhT0NULURnTlFKNHJUQjNyRnlSaXgwdW54S1dZdTVaSU9hRjBmQkNJZVZvNW40ZWlEd2lsYXdaWXlOSmhVOXZB?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 11:45:20 GMT",
+      "source": "YouTube",
+      "description_original": "'มะพร้าวทะเลทราย' ไม้ประดับสุดว้าว! สวนธเนศ จ.ลพบุรี | เรื่องเด็ดเอ็ดตะโร | 30 พ.ย.69 (3/4)&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "b2c02130030a",
+      "title_en": "'มะพร้าวทะเลทราย' ไม้ประดับสุดว้าว! สวนธเนศ จ.ลพบุรี | เรื่องเด็ดเอ็ดตะโร | 30 พ.ย.69 (3/4) - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-11-30T23:49:16.821454+00:00"
+    },
+    {
       "title_original": "วุ้นดอกไม้ถ้วยพอดีคำ #วุ้นชลบุรี #เค้กวุ้นชลบุรี #วุ้นดอกไม้ #วุ้นแฟนซี #วุ้นกะทิมะพร้าวน้ำหอม - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95clB4TzVOajJMb2dDTzRJdkVOODVvbGFld1ZxOURiSzVPZEJEODBVbHZaTnJlc1U2NVhUdmlsVmxFalF3Uk5WT3RIR1c3OElOR3RHRw?oc=5",
       "pub_date": "Sat, 28 Nov 2026 07:42:53 GMT",
@@ -7062,40 +7076,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-10T23:37:52.339111+00:00"
-    },
-    {
-      "title_original": "กรมทรัพย์สินทางปัญญา ขึ้นทะเบียน ‘มะนาวแป้นดำเนินสะดวก’ และ ‘มะม่วงน้ำดอกไม้ราชบุรี’ GI น้องใหม่จ.ราชบุรี - js100.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xcjEyaGJKbmNYWGlPeThKUG1GX1IwVU4xUXlySGxrSkwzMVkxMWZvNTY0X3BlTHZUNWhuZXpUMERQd2k1d0dCR0pqd2lFZEVWYkRvaEpxY1ZDUQ?oc=5",
-      "pub_date": "Mon, 10 Aug 2026 10:02:31 GMT",
-      "source": "js100.com",
-      "description_original": "กรมทรัพย์สินทางปัญญา ขึ้นทะเบียน ‘มะนาวแป้นดำเนินสะดวก’ และ ‘มะม่วงน้ำดอกไม้ราชบุรี’ GI น้องใหม่จ.ราชบุรี&nbsp;&nbsp;js100.com",
-      "is_priority_outlet": false,
-      "id": "eeaa28f32519",
-      "title_en": "กรมทรัพย์สินทางปัญญา ขึ้นทะเบียน ‘มะนาวแป้นดำเนินสะดวก’ และ ‘มะม่วงน้ำดอกไม้ราชบุรี’ GI น้องใหม่จ.ราชบุรี - js100.com",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-10T11:41:08.105443+00:00"
     }
   ],
-  "last_updated": "2026-11-30T16:21:21.790428+00:00",
+  "last_updated": "2026-11-30T23:49:16.821454+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-09T21:12:02.916062+00:00",
-      "new_articles": 1
-    },
-    {
-      "timestamp": "2026-11-10T04:30:47.304329+00:00",
-      "new_articles": 0
-    },
-    {
-      "timestamp": "2026-11-10T13:06:37.291388+00:00",
-      "new_articles": 3
-    },
-    {
-      "timestamp": "2026-11-10T18:22:28.266932+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-11-11T02:37:01.223980+00:00",
       "new_articles": 2
@@ -7331,6 +7315,10 @@
     {
       "timestamp": "2026-11-30T16:21:21.790446+00:00",
       "new_articles": 0
+    },
+    {
+      "timestamp": "2026-11-30T23:49:16.821454+00:00",
+      "new_articles": 1
     }
   ]
 }
