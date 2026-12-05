@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "#วุ้นชลบุรี #เค้กวุ้นชลบุรี #เค้กวุ้นแฟนซี #เค้กวุ้นวันเกิด #เค้กวุ้นดอกไม้ #วุ้นกะทิมะพร้าวน้ำหอม - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Vak5wUm9HVG1RR21kMmtxQXYwVE9LcEpVd0JiWDJlbGNLZ19wWUpja0UwVVZrNUFXTm1OS1h3N1UxM2V5RWdBdXRJa2Y0LXdWbENSUw?oc=5",
+      "pub_date": "Sat, 05 Dec 2026 14:08:44 GMT",
+      "source": "YouTube",
+      "description_original": "#วุ้นชลบุรี #เค้กวุ้นชลบุรี #เค้กวุ้นแฟนซี #เค้กวุ้นวันเกิด #เค้กวุ้นดอกไม้ #วุ้นกะทิมะพร้าวน้ำหอม&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "5778d92562f2",
+      "title_en": "#วุ้นชลบุรี #เค้กวุ้นชลบุรี #เค้กวุ้นแฟนซี #เค้กวุ้นวันเกิด #เค้กวุ้นดอกไม้ #วุ้นกะทิมะพร้าวน้ำหอม - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-05T19:00:08.910441+00:00"
+    },
+    {
       "title_original": "ชู GI ไทย 269 รายการ มูลค่า 1.17 แสนล้านบาท เปิดเวที “พาณิชย์เอ็กซ์โป” ขยายตลาด - ข่าวหุ้นธุรกิจออนไลน์",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84cTBDdVFGWGpqSU1vQzlFbmJaVUpyd0F6Tm90cUFqaFUxV0YwZVRQWVNCMUNNM3BVQTVEYkxIaXZqZUk2Y1R5UDhRaHVLalB5SEdz?oc=5",
       "pub_date": "Sat, 05 Dec 2026 06:51:25 GMT",
@@ -7062,28 +7076,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-15T11:11:14.488581+00:00"
-    },
-    {
-      "title_original": "เกษตรฯ รุกตลาด 'ผลไม้ไทย ' ตรงจากสวนกวาดรายได้ 8.6 แสนบาท - bangkokbiznews",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nZ3pZVktuRWNtbXltUkthVWZEVUg4aU5mOC0tZmI4VkxPS3FNRGFxVGZ2OFk0RlJjVmtITFctUG1WTHNoMFhMUVZhRERZM2x1Y3YtV1VsUVNReXds?oc=5",
-      "pub_date": "Fri, 14 Aug 2026 22:21:00 GMT",
-      "source": "bangkokbiznews",
-      "description_original": "เกษตรฯ รุกตลาด 'ผลไม้ไทย ' ตรงจากสวนกวาดรายได้ 8.6 แสนบาท&nbsp;&nbsp;bangkokbiznews",
-      "is_priority_outlet": false,
-      "id": "7a2f2ad735a3",
-      "title_en": "เกษตรฯ รุกตลาด 'ผลไม้ไทย ' ตรงจากสวนกวาดรายได้ 8.6 แสนบาท - bangkokbiznews",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-15T05:14:37.455919+00:00"
     }
   ],
-  "last_updated": "2026-12-05T13:54:22.684130+00:00",
+  "last_updated": "2026-12-05T19:00:08.910441+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-15T02:27:18.345322+00:00",
-      "new_articles": 0
-    },
     {
       "timestamp": "2026-11-15T12:20:49.462633+00:00",
       "new_articles": 2
@@ -7319,6 +7315,10 @@
     {
       "timestamp": "2026-12-05T13:54:22.684130+00:00",
       "new_articles": 2
+    },
+    {
+      "timestamp": "2026-12-05T19:00:08.910441+00:00",
+      "new_articles": 1
     }
   ]
 }
