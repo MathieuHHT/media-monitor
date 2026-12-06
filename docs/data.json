@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "แกงกะทิแซลมอนมิโสะ Coconut Miso Salmon Soup : พลพรรคนักปรุงHOMECOOKED - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DX1hmNlRaUmIwcndJckhodjNqTjVMdVZmbTFERlFuN1F4LWZxWU4xQ3F5T2VhMFJJbU9QbjZGWHA2M2JkMUxHUW5IOFFMendpc2RwTWln?oc=5",
+      "pub_date": "Sun, 06 Dec 2026 04:15:34 GMT",
+      "source": "YouTube",
+      "description_original": "แกงกะทิแซลมอนมิโสะ Coconut Miso Salmon Soup : พลพรรคนักปรุงHOMECOOKED&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "acce3b3671a1",
+      "title_en": "แกงกะทิแซลมอนมิโสะ Coconut Miso Salmon Soup : พลพรรคนักปรุงHOMECOOKED - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-06T14:02:51.625930+00:00"
+    },
+    {
       "title_original": "#วุ้นชลบุรี #เค้กวุ้นชลบุรี #เค้กวุ้นแฟนซี #เค้กวุ้นวันเกิด #เค้กวุ้นดอกไม้ #วุ้นกะทิมะพร้าวน้ำหอม - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Vak5wUm9HVG1RR21kMmtxQXYwVE9LcEpVd0JiWDJlbGNLZ19wWUpja0UwVVZrNUFXTm1OS1h3N1UxM2V5RWdBdXRJa2Y0LXdWbENSUw?oc=5",
       "pub_date": "Sat, 05 Dec 2026 14:08:44 GMT",
@@ -7062,32 +7076,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-15T11:11:14.488581+00:00"
-    },
-    {
-      "title_original": "เปิดเกมสกัด “น้ำมะพร้าวปลอม” เช็กสมดุลผลผลิต 4 จังหวัด หวังดันราคาหน้าสวน - ประชาชาติธุรกิจ",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03c3ZUSFAtcTZmdi1Damx1VU1jRktLM1F0Y3M0NEJIM3JsT3A4am9UUExXMG8zdDFuY01aSVhaRW1lOE1VNW5zOG9KX1ZFdUxpd010T2gzUHlvdDgz?oc=5",
-      "pub_date": "Sat, 15 Aug 2026 04:18:21 GMT",
-      "source": "ประชาชาติธุรกิจ",
-      "description_original": "เปิดเกมสกัด “น้ำมะพร้าวปลอม” เช็กสมดุลผลผลิต 4 จังหวัด หวังดันราคาหน้าสวน&nbsp;&nbsp;ประชาชาติธุรกิจ",
-      "is_priority_outlet": false,
-      "id": "61761ee20c91",
-      "title_en": "เปิดเกมสกัด “น้ำมะพร้าวปลอม” เช็กสมดุลผลผลิต 4 จังหวัด หวังดันราคาหน้าสวน - ประชาชาติธุรกิจ",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-15T11:11:14.488581+00:00"
     }
   ],
-  "last_updated": "2026-12-06T03:44:11.782769+00:00",
+  "last_updated": "2026-12-06T14:02:51.625930+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-15T12:20:49.462633+00:00",
-      "new_articles": 2
-    },
-    {
-      "timestamp": "2026-11-15T17:29:55.438462+00:00",
-      "new_articles": 0
-    },
     {
       "timestamp": "2026-11-16T02:37:24.151341+00:00",
       "new_articles": 1
@@ -7323,6 +7315,10 @@
     {
       "timestamp": "2026-12-06T03:44:11.782781+00:00",
       "new_articles": 0
+    },
+    {
+      "timestamp": "2026-12-06T14:02:51.625930+00:00",
+      "new_articles": 1
     }
   ]
 }
