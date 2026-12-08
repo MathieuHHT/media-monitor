@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "กินอาหารถูก VS แพง!! มะพร้าวลูกละ 1,000,000฿ VS 10฿!! [Ver. 2026] - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sUmZqS3VpakdEUUhud3MxOUlaa09NcXZxOFQ2cnl2SUVtVEFwX1czUnM0R25OSmwxLV91M2JuSmFVaERsaU84N2ZjNUJEVlNSUVFGWTZn?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 08:45:28 GMT",
+      "source": "YouTube",
+      "description_original": "กินอาหารถูก VS แพง!! มะพร้าวลูกละ 1,000,000฿ VS 10฿!! [Ver. 2026]&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "0dea822d5217",
+      "title_en": "กินอาหารถูก VS แพง!! มะพร้าวลูกละ 1,000,000฿ VS 10฿!! [Ver. 2026] - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-08T22:09:07.067308+00:00"
+    },
+    {
       "title_original": "ซิตี้แบงก์ปล่อยสินเชื่อสีเขียวให้ฮาร์มเลส ฮาร์เวสท์ หนุนเกษตรกรไทยปลูกมะพร้าวยั่งยืน - สยามรัฐ",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UV2RSTllLaGQ1V2JoQnBFMFRSVkFQRU9kbUpsWVM1cHV6NTRsT3JaQzhfZmI2bkJMQ0lZdEJiaTVEXzZpUmdVMVlhYXVKRk5jY2JB?oc=5",
       "pub_date": "Tue, 08 Dec 2026 11:13:47 GMT",
@@ -7062,28 +7076,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-16T05:17:12.450600+00:00"
-    },
-    {
-      "title_original": "​“ศุภจี”ลงพื้นที่บ้านแพ้ว โชว์แผนช่วยมะพร้าวน้ำหอม ดันตั้งล้งชุมชน 12 แห่ง - commercenewsagency",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00ckI1R0Z5WkxzRDItQ0ZsSF9RUmt2Z2I4WXlpaF9LdklubWVwZmJIb0dYY3dhZGJlNTJYME84ajBDUzhSZU5wc0V0TVBjbmlhbGNIMk54RQ?oc=5",
-      "pub_date": "Sun, 16 Aug 2026 03:19:47 GMT",
-      "source": "commercenewsagency",
-      "description_original": "​“ศุภจี”ลงพื้นที่บ้านแพ้ว โชว์แผนช่วยมะพร้าวน้ำหอม ดันตั้งล้งชุมชน 12 แห่ง&nbsp;&nbsp;commercenewsagency",
-      "is_priority_outlet": false,
-      "id": "e0c26eb269f6",
-      "title_en": "​“ศุภจี”ลงพื้นที่บ้านแพ้ว โชว์แผนช่วยมะพร้าวน้ำหอม ดันตั้งล้งชุมชน 12 แห่ง - commercenewsagency",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-16T05:17:12.450600+00:00"
     }
   ],
-  "last_updated": "2026-12-08T16:03:24.191952+00:00",
+  "last_updated": "2026-12-08T22:09:07.067308+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-18T04:03:26.914214+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-11-18T13:32:35.009432+00:00",
       "new_articles": 3
@@ -7318,6 +7314,10 @@
     },
     {
       "timestamp": "2026-12-08T16:03:24.191952+00:00",
+      "new_articles": 1
+    },
+    {
+      "timestamp": "2026-12-08T22:09:07.067308+00:00",
       "new_articles": 1
     }
   ]
