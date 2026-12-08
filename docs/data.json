@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "title_original": "ซิตี้แบงก์ปล่อยสินเชื่อสีเขียวให้ฮาร์มเลส ฮาร์เวสท์ หนุนเกษตรกรไทยปลูกมะพร้าวยั่งยืน - สยามรัฐ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UV2RSTllLaGQ1V2JoQnBFMFRSVkFQRU9kbUpsWVM1cHV6NTRsT3JaQzhfZmI2bkJMQ0lZdEJiaTVEXzZpUmdVMVlhYXVKRk5jY2JB?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 11:13:47 GMT",
+      "source": "สยามรัฐ",
+      "description_original": "ซิตี้แบงก์ปล่อยสินเชื่อสีเขียวให้ฮาร์มเลส ฮาร์เวสท์ หนุนเกษตรกรไทยปลูกมะพร้าวยั่งยืน&nbsp;&nbsp;สยามรัฐ",
+      "is_priority_outlet": false,
+      "id": "dcf9b6577831",
+      "title_en": "ซิตี้แบงก์ปล่อยสินเชื่อสีเขียวให้ฮาร์มเลส ฮาร์เวสท์ หนุนเกษตรกรไทยปลูกมะพร้าวยั่งยืน - สยามรัฐ",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [
+        {
+          "key": "harmless_harvest",
+          "name_en": "Harmless Harvest",
+          "role": "Company",
+          "priority": "high"
+        }
+      ],
+      "first_seen": "2026-12-08T16:03:24.191952+00:00"
+    },
+    {
       "title_original": "กระทรวงพาณิชย์ - กระทรวงพาณิชย์",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwcjhZWTc3ZjRLZEN6bS04VlQ5WkhBWWoyd3ZWNW9mZEl0VU8tQXJ4cy1tNmRTQjM5SHJfZUxQRGwweFZJOFJZMl82WHZ5TlBaeERMNjdHQWZIRDNQTUItS1M4M1dHOXl0VlFSUm4xbFZONVk?oc=5",
       "pub_date": "Tue, 08 Dec 2026 03:32:07 GMT",
@@ -7055,28 +7076,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-16T05:17:12.450600+00:00"
-    },
-    {
-      "title_original": "“ศุภจี” เร่งตั้งล้งมะพร้าว 12 แห่ง รับผลผลิตพุ่ง 13% สกัดราคาดิ่ง - ข่าวหุ้นธุรกิจออนไลน์",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3UENUWl83X19oV2E2SEFCLWJSQXN4dnJ6cUhudFZyZEJlOTdfUUN2Yi1pdjVkUzhyNzY4NjJ4RF91MlhBWVlERHFYNDdSVHRVVkww?oc=5",
-      "pub_date": "Sun, 16 Aug 2026 02:53:16 GMT",
-      "source": "ข่าวหุ้นธุรกิจออนไลน์",
-      "description_original": "“ศุภจี” เร่งตั้งล้งมะพร้าว 12 แห่ง รับผลผลิตพุ่ง 13% สกัดราคาดิ่ง&nbsp;&nbsp;ข่าวหุ้นธุรกิจออนไลน์",
-      "is_priority_outlet": false,
-      "id": "a8d6016a99b4",
-      "title_en": "“ศุภจี” เร่งตั้งล้งมะพร้าว 12 แห่ง รับผลผลิตพุ่ง 13% สกัดราคาดิ่ง - ข่าวหุ้นธุรกิจออนไลน์",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-16T05:17:12.450600+00:00"
     }
   ],
-  "last_updated": "2026-12-08T08:03:04.686351+00:00",
+  "last_updated": "2026-12-08T16:03:24.191952+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-17T19:29:18.515616+00:00",
-      "new_articles": 2
-    },
     {
       "timestamp": "2026-11-18T04:03:26.914214+00:00",
       "new_articles": 1
@@ -7312,6 +7315,10 @@
     {
       "timestamp": "2026-12-08T08:03:04.686351+00:00",
       "new_articles": 2
+    },
+    {
+      "timestamp": "2026-12-08T16:03:24.191952+00:00",
+      "new_articles": 1
     }
   ]
 }
