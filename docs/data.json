@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "กรมทรัพย์สินทางปัญญา ร่วมบูรณาการ โชว์อัตลักษณ์ “GI ไทย” ในงาน “พาณิชย์เอ็กซ์โป 2026” - กระทรวงพาณิชย์",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1OU95aHpHbFhTT1ptZ05SdUxRSDhRUWtnZ3NnckQ3MUk4V0E4dDVELVBOZndsVHF6cXhLOWFGZE9JTUc2eDQtOTl3YjB3RjM0ZGc1cWo4MGpkZV8tXzhqWGxCdFRCbGdENzAzNQ?oc=5",
+      "pub_date": "Sat, 05 Dec 2026 15:14:02 GMT",
+      "source": "กระทรวงพาณิชย์",
+      "description_original": "กรมทรัพย์สินทางปัญญา ร่วมบูรณาการ โชว์อัตลักษณ์ “GI ไทย” ในงาน “พาณิชย์เอ็กซ์โป 2026”&nbsp;&nbsp;กระทรวงพาณิชย์",
+      "is_priority_outlet": false,
+      "id": "9d45238e542c",
+      "title_en": "กรมทรัพย์สินทางปัญญา ร่วมบูรณาการ โชว์อัตลักษณ์ “GI ไทย” ในงาน “พาณิชย์เอ็กซ์โป 2026” - กระทรวงพาณิชย์",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-11T03:59:43.873898+00:00"
+    },
+    {
       "title_original": "มัทฉะ น้ำมะพร้าวน้ำหอมแท้ๆ ที่ สีดาการ์เด้น เสาไห้ สระบุรี - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fbjNwdHRCMG9UN2xQbVZfZGpmSkdJSHY3LU0tWTJLWlpCTmZlWThZTmZDR01aSm41bnR4bzFPNm04YXNlSFFpZWhHaC1wOWh0NHpKZg?oc=5",
       "pub_date": "Wed, 09 Dec 2026 09:14:34 GMT",
@@ -7062,28 +7076,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-17T05:25:12.706405+00:00"
-    },
-    {
-      "title_original": "“ศุภจี” นำพาณิชย์ลุยบ้านแพ้ว เร่งตั้ง “ล้งชุมชนมะพร้าวน้ำหอม” บูรณาการทุกหน่วยงานแก้ปัญหาทุกมิติ - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MdFdLQVBwQXVCLWFaSW5tWGJIcmxVLUFYNFh6UDhkV3FSaGpYRG5sMWNNNDJRVGt0cmVDZzRWV2tMU3JDWUR5Z2xuLXNCSDAyNk1YVFB3?oc=5",
-      "pub_date": "Sun, 16 Aug 2026 18:35:22 GMT",
-      "source": "YouTube",
-      "description_original": "“ศุภจี” นำพาณิชย์ลุยบ้านแพ้ว เร่งตั้ง “ล้งชุมชนมะพร้าวน้ำหอม” บูรณาการทุกหน่วยงานแก้ปัญหาทุกมิติ&nbsp;&nbsp;YouTube",
-      "is_priority_outlet": false,
-      "id": "19cca3183f65",
-      "title_en": "“ศุภจี” นำพาณิชย์ลุยบ้านแพ้ว เร่งตั้ง “ล้งชุมชนมะพร้าวน้ำหอม” บูรณาการทุกหน่วยงานแก้ปัญหาทุกมิติ - YouTube",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-17T05:25:12.706405+00:00"
     }
   ],
-  "last_updated": "2026-12-10T20:24:26.384720+00:00",
+  "last_updated": "2026-12-11T03:59:43.873898+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-20T03:53:53.153900+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-11-20T13:41:46.095963+00:00",
       "new_articles": 1
@@ -7319,6 +7315,10 @@
     {
       "timestamp": "2026-12-10T20:24:26.384720+00:00",
       "new_articles": 2
+    },
+    {
+      "timestamp": "2026-12-11T03:59:43.873898+00:00",
+      "new_articles": 1
     }
   ]
 }
