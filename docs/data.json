@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "การปอกมะพร้าวไม่ใช่เรื่องยากอีกต่อไป‼️นี่คือเคล็ดลับการปอกที่สมบูรณ์แบบที่สุด #ร้านแม็กมะพร้าวน้ำหอม - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81TjdfZUdDb1ZEeFYxeEFqbkpQdVhnT1lkcUgyRko3MEtETmF0Y2Y1OVFNYzY2SHY2OV9fTW1PeWFTZzEwcDRYNmhZUTRDelBBb3JhdQ?oc=5",
+      "pub_date": "Sun, 13 Dec 2026 05:19:21 GMT",
+      "source": "YouTube",
+      "description_original": "การปอกมะพร้าวไม่ใช่เรื่องยากอีกต่อไป‼️นี่คือเคล็ดลับการปอกที่สมบูรณ์แบบที่สุด #ร้านแม็กมะพร้าวน้ำหอม&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "c6bb5eea6cb1",
+      "title_en": "การปอกมะพร้าวไม่ใช่เรื่องยากอีกต่อไป‼️นี่คือเคล็ดลับการปอกที่สมบูรณ์แบบที่สุด #ร้านแม็กมะพร้าวน้ำหอม - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-13T09:55:29.426084+00:00"
+    },
+    {
       "title_original": "คอมเมนต์ยุโรป สหภาพยุโรปจดลิขสิทธิ์คุ้มครองชื่อ มะพร้าวน้ำหอมไทยราชบุรี - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NcWJRTktzZWZ6M21FaUp1OFhJOFZYaGt1R05EZVFZb0VxX1F3T0l1MVp2Q0NIenVPaXpOUDNpN1VNcmJVcWdMVW50bGE2bmRMZmVKRDB3?oc=5",
       "pub_date": "Fri, 11 Dec 2026 11:00:08 GMT",
@@ -7048,51 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-17T23:25:58.337353+00:00"
-    },
-    {
-      "title_original": "ลุยตรวจนิติบุคคล 36,277 ราย กรมพัฒน์ฯ แฉต่างชาติ ถือครองโฉนดที่ดินอื้อ - Thai PBS",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WVW9JWWo5aTV2WERncktyOEcxXzlFcTFzOTdzUG1tU2RRYk5hOF9VQnRNVm9ROW9ZRlJoLVJraEEwQk9pVmk3S2NkSHoxOVM3YUVfUmE2U04?oc=5",
-      "pub_date": "Mon, 17 Aug 2026 11:31:10 GMT",
-      "source": "Thai PBS",
-      "description_original": "ลุยตรวจนิติบุคคล 36,277 ราย กรมพัฒน์ฯ แฉต่างชาติ ถือครองโฉนดที่ดินอื้อ&nbsp;&nbsp;Thai PBS",
-      "is_priority_outlet": true,
-      "id": "61df303dc835",
-      "title_en": "ลุยตรวจนิติบุคคล 36,277 ราย กรมพัฒน์ฯ แฉต่างชาติ ถือครองโฉนดที่ดินอื้อ - Thai PBS",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [
-        {
-          "key": "poonpong",
-          "name_en": "Poonpong Naiyanapakorn",
-          "role": "Director General, Department of Business Development",
-          "priority": "high"
-        }
-      ],
-      "first_seen": "2026-08-17T23:25:58.337353+00:00"
     }
   ],
-  "last_updated": "2026-12-13T02:28:55.961495+00:00",
+  "last_updated": "2026-12-13T09:55:29.426084+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-21T03:50:06.059254+00:00",
-      "new_articles": 2
-    },
-    {
-      "timestamp": "2026-11-21T13:07:10.399275+00:00",
-      "new_articles": 2
-    },
-    {
-      "timestamp": "2026-11-21T17:49:43.560438+00:00",
-      "new_articles": 2
-    },
-    {
-      "timestamp": "2026-11-22T02:53:55.324925+00:00",
-      "new_articles": 1
-    },
-    {
-      "timestamp": "2026-11-22T12:55:22.490543+00:00",
-      "new_articles": 5
-    },
     {
       "timestamp": "2026-11-22T18:08:36.593205+00:00",
       "new_articles": 1
@@ -7328,6 +7301,10 @@
     {
       "timestamp": "2026-12-13T02:28:55.961510+00:00",
       "new_articles": 0
+    },
+    {
+      "timestamp": "2026-12-13T09:55:29.426084+00:00",
+      "new_articles": 1
     }
   ]
 }
