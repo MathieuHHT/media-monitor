@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "มะพร้าวน้ำหอมป่วย ดินเป็นกรด ฉีดซุปเปอร์คีโตเมียมลงดิน รักษาโรครากเน่าโคนเน่า - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xS2JyemxGVXB3N3hKQ2RxME1FNDJNTGtzUDU1UjBzUVJ5cWgtWGI2UWxRZ05VSjQ2RlVLUVpRWnVjZGFkbW9XSWYxbHpXQUJUc1dBTw?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 00:00:26 GMT",
+      "source": "YouTube",
+      "description_original": "มะพร้าวน้ำหอมป่วย ดินเป็นกรด ฉีดซุปเปอร์คีโตเมียมลงดิน รักษาโรครากเน่าโคนเน่า&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "508c066e0cbe",
+      "title_en": "มะพร้าวน้ำหอมป่วย ดินเป็นกรด ฉีดซุปเปอร์คีโตเมียมลงดิน รักษาโรครากเน่าโคนเน่า - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-14T02:15:58.179883+00:00"
+    },
+    {
       "title_original": "การปอกมะพร้าวไม่ใช่เรื่องยากอีกต่อไป‼️นี่คือเคล็ดลับการปอกที่สมบูรณ์แบบที่สุด #ร้านแม็กมะพร้าวน้ำหอม - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81TjdfZUdDb1ZEeFYxeEFqbkpQdVhnT1lkcUgyRko3MEtETmF0Y2Y1OVFNYzY2SHY2OV9fTW1PeWFTZzEwcDRYNmhZUTRDelBBb3JhdQ?oc=5",
       "pub_date": "Sun, 13 Dec 2026 05:19:21 GMT",
@@ -7048,32 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-18T05:18:21.446974+00:00"
-    },
-    {
-      "title_original": "'ศุภจี' ชงสส.เขต4 สมุทรสาครลงพื้นที่บ้านแพ้ว แก้ปัญหาราคามะพร้าวน้ำหอมตกต่ำ ดันล้งชุมชน เพิ่มมูลค่าครบวงจร - เดลินิวส์",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JbmpHR3hlbE9nNzRhT0F0ZXExWWNQYVl0ek1qRkdqeFBDY2hTdWw4U08zY0FyZ0tfV210Nzd1eTNoa3prNlFJVTlMcWpscmotUXVV?oc=5",
-      "pub_date": "Mon, 17 Aug 2026 14:30:00 GMT",
-      "source": "เดลินิวส์",
-      "description_original": "'ศุภจี' ชงสส.เขต4 สมุทรสาครลงพื้นที่บ้านแพ้ว แก้ปัญหาราคามะพร้าวน้ำหอมตกต่ำ ดันล้งชุมชน เพิ่มมูลค่าครบวงจร&nbsp;&nbsp;เดลินิวส์",
-      "is_priority_outlet": false,
-      "id": "9b525849a8c7",
-      "title_en": "'ศุภจี' ชงสส.เขต4 สมุทรสาครลงพื้นที่บ้านแพ้ว แก้ปัญหาราคามะพร้าวน้ำหอมตกต่ำ ดันล้งชุมชน เพิ่มมูลค่าครบวงจร - เดลินิวส์",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-17T23:25:58.337353+00:00"
     }
   ],
-  "last_updated": "2026-12-13T19:36:40.259575+00:00",
+  "last_updated": "2026-12-14T02:15:58.179883+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-22T18:08:36.593205+00:00",
-      "new_articles": 1
-    },
-    {
-      "timestamp": "2026-11-23T03:35:12.938439+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-11-23T15:29:42.545744+00:00",
       "new_articles": 1
@@ -7309,6 +7301,10 @@
     {
       "timestamp": "2026-12-13T19:36:40.259593+00:00",
       "new_articles": 0
+    },
+    {
+      "timestamp": "2026-12-14T02:15:58.179883+00:00",
+      "new_articles": 1
     }
   ]
 }
