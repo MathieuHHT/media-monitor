@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "ไทยเคยครองตลาดมะพร้าวจีน 3 ใน 4 ปีที่แล้วเหลือไม่ถึงครึ่ง! - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56aXEyZ2FoRVVSYTI3WEhURkJhSU56UXdadkRYMTFEQ2dodERsdlc4c1BnV19jeHJWTHpOemJHY1prRHhxREVBcEQ4U3pTQkEwX2hOZA?oc=5",
+      "pub_date": "Mon, 14 Dec 2026 02:00:11 GMT",
+      "source": "YouTube",
+      "description_original": "ไทยเคยครองตลาดมะพร้าวจีน 3 ใน 4 ปีที่แล้วเหลือไม่ถึงครึ่ง!&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "1e8150484eac",
+      "title_en": "ไทยเคยครองตลาดมะพร้าวจีน 3 ใน 4 ปีที่แล้วเหลือไม่ถึงครึ่ง! - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-14T10:32:48.281079+00:00"
+    },
+    {
       "title_original": "มะพร้าวน้ำหอมป่วย ดินเป็นกรด ฉีดซุปเปอร์คีโตเมียมลงดิน รักษาโรครากเน่าโคนเน่า - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xS2JyemxGVXB3N3hKQ2RxME1FNDJNTGtzUDU1UjBzUVJ5cWgtWGI2UWxRZ05VSjQ2RlVLUVpRWnVjZGFkbW9XSWYxbHpXQUJUc1dBTw?oc=5",
       "pub_date": "Tue, 08 Dec 2026 00:00:26 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-18T05:18:21.446974+00:00"
-    },
-    {
-      "title_original": "น้ำลดหอยผุด! พาขุดหอยลูกกะทิ ด้วยกะลามะพร้าว อ.หลังสวน จ.ชุมพร | ตามอำเภอจาน | 11 ส.ค.69 Full EP - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxNFVURTBLNm1kVWk3ancxaEcxTnlCNDdpazVIdUQ4MlpNaHV2dzhrUDA0YlBaNk5NNDVlUXE5MlBzVHBwZGJXdFRNSkh0NkFYaFNDUWFR?oc=5",
-      "pub_date": "Tue, 11 Aug 2026 11:15:06 GMT",
-      "source": "YouTube",
-      "description_original": "น้ำลดหอยผุด! พาขุดหอยลูกกะทิ ด้วยกะลามะพร้าว อ.หลังสวน จ.ชุมพร | ตามอำเภอจาน | 11 ส.ค.69 Full EP&nbsp;&nbsp;YouTube",
-      "is_priority_outlet": false,
-      "id": "2600f791e75e",
-      "title_en": "น้ำลดหอยผุด! พาขุดหอยลูกกะทิ ด้วยกะลามะพร้าว อ.หลังสวน จ.ชุมพร | ตามอำเภอจาน | 11 ส.ค.69 Full EP - YouTube",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-18T05:18:21.446974+00:00"
     }
   ],
-  "last_updated": "2026-12-14T02:15:58.179883+00:00",
+  "last_updated": "2026-12-14T10:32:48.281079+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-23T15:29:42.545744+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-11-23T22:18:33.022511+00:00",
       "new_articles": 1
@@ -7304,6 +7300,10 @@
     },
     {
       "timestamp": "2026-12-14T02:15:58.179883+00:00",
+      "new_articles": 1
+    },
+    {
+      "timestamp": "2026-12-14T10:32:48.281079+00:00",
       "new_articles": 1
     }
   ]
