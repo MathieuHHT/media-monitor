@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "ตัวจบมะพร้าวน้ำหอม #ไซรัปมะพร้าว #ไซรัปมะพร้าวน้ำหอมซินญอริต้า #ไซรัปมะพร้าวน้ำหอม #ไซรัปซินญอริต้า - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sbEdpVjA0aXpqXzdJWWlydUZvMkItd2RJc1FreHFmZzVOMmNNMElvelpmSlBXbjNtNXJUNU5yT3pvdHdKdmw5RTBJTWZUWHhoSHBjSQ?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 04:30:33 GMT",
+      "source": "YouTube",
+      "description_original": "ตัวจบมะพร้าวน้ำหอม #ไซรัปมะพร้าว #ไซรัปมะพร้าวน้ำหอมซินญอริต้า #ไซรัปมะพร้าวน้ำหอม #ไซรัปซินญอริต้า&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "79243d06c0b6",
+      "title_en": "ตัวจบมะพร้าวน้ำหอม #ไซรัปมะพร้าว #ไซรัปมะพร้าวน้ำหอมซินญอริต้า #ไซรัปมะพร้าวน้ำหอม #ไซรัปซินญอริต้า - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-16T10:06:46.330864+00:00"
+    },
+    {
       "title_original": "การส่งมะพร้าวน้ำหอมบ้านแพ้วธงชนะ - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xOVFtT20wZ2FOTUtMVWhuOHAwQ1RxTTFzekZRUlhJRkExazNlVUU5RVBlYjVOcm1BbFhiczJ5UUJ1U0NRREYxYWE0MmpCOUpCeF8tZ1l3?oc=5",
       "pub_date": "Wed, 16 Dec 2026 03:49:42 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-19T11:16:33.827592+00:00"
-    },
-    {
-      "title_original": "พาณิชย์ ลงพื้นที่ อ.สามพราน จ.นครปฐม ติดตามสถานการณ์และแก้ปัญหาปลอมปนน้ำมะพร้าวตามข้อสั่งการนายกรัฐมนตรี - กรมประชาสัมพันธ์",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zOEQyVUZibU5KY2VVb1o0MjN2NXJjNzl4ZVNfaXE1Z0hWRDdZZ1F5UE11UDhhNndtQk8wM2J0NF9wZHg5T0tZQnYxTEQ1Y1B2Um9kT0NXd3NZaVNacGk2d0VWWUM0MHdBN01OakZYWDNNQTg?oc=5",
-      "pub_date": "Fri, 14 Aug 2026 07:07:49 GMT",
-      "source": "กรมประชาสัมพันธ์",
-      "description_original": "พาณิชย์ ลงพื้นที่ อ.สามพราน จ.นครปฐม ติดตามสถานการณ์และแก้ปัญหาปลอมปนน้ำมะพร้าวตามข้อสั่งการนายกรัฐมนตรี&nbsp;&nbsp;กรมประชาสัมพันธ์",
-      "is_priority_outlet": false,
-      "id": "56c7bd40f6a6",
-      "title_en": "พาณิชย์ ลงพื้นที่ อ.สามพราน จ.นครปฐม ติดตามสถานการณ์และแก้ปัญหาปลอมปนน้ำมะพร้าวตามข้อสั่งการนายกรัฐมนตรี - กรมประชาสัมพันธ์",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-18T23:24:34.778204+00:00"
     }
   ],
-  "last_updated": "2026-12-16T04:53:51.125277+00:00",
+  "last_updated": "2026-12-16T10:06:46.330864+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-25T15:05:49.337978+00:00",
-      "new_articles": 3
-    },
     {
       "timestamp": "2026-11-25T20:18:03.363167+00:00",
       "new_articles": 1
@@ -7304,6 +7300,10 @@
     },
     {
       "timestamp": "2026-12-16T04:53:51.125277+00:00",
+      "new_articles": 1
+    },
+    {
+      "timestamp": "2026-12-16T10:06:46.330864+00:00",
       "new_articles": 1
     }
   ]
