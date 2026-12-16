@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "บุกเบิกที่ดินเตรียมทำสวนมะพร้าวน้ำหอมกลางหุบเขา [อาข่าน้อย] - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ua0hQbW1mQnhfMEw4ckJjQWNqaF9nT0pxQ2R1enNQN2NoODFMdjNIbF9HZkQwV1FaQ1ZkUWhFVk45MEM0QXJENzZWYWRvNjNIM09wXzR3?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 12:10:27 GMT",
+      "source": "YouTube",
+      "description_original": "บุกเบิกที่ดินเตรียมทำสวนมะพร้าวน้ำหอมกลางหุบเขา [อาข่าน้อย]&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "896fb2c7cc42",
+      "title_en": "บุกเบิกที่ดินเตรียมทำสวนมะพร้าวน้ำหอมกลางหุบเขา [อาข่าน้อย] - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-16T15:41:54.153654+00:00"
+    },
+    {
       "title_original": "ตัวจบมะพร้าวน้ำหอม #ไซรัปมะพร้าว #ไซรัปมะพร้าวน้ำหอมซินญอริต้า #ไซรัปมะพร้าวน้ำหอม #ไซรัปซินญอริต้า - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sbEdpVjA0aXpqXzdJWWlydUZvMkItd2RJc1FreHFmZzVOMmNNMElvelpmSlBXbjNtNXJUNU5yT3pvdHdKdmw5RTBJTWZUWHhoSHBjSQ?oc=5",
       "pub_date": "Wed, 16 Dec 2026 04:30:33 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-19T11:16:33.827592+00:00"
-    },
-    {
-      "title_original": "ฝนฟ้าอากาศเช้านี้ 19 ส.ค.69 | สลด ต้นมะพร้าวล้มทับเจ้าของสวนกล้วยไม้ | เช้านี้ที่หมอชิต - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54ZGRMSV8tREJVczdDcjc3NDZiXzZWNWEzUzJwcVhfa2hSeDBDNzNvWTBPMmtzeHZfWXhERkVhdk1ZY3VKLTR0T2Jud3RyUmNnUURVM0l3?oc=5",
-      "pub_date": "Wed, 19 Aug 2026 04:16:11 GMT",
-      "source": "YouTube",
-      "description_original": "ฝนฟ้าอากาศเช้านี้ 19 ส.ค.69 | สลด ต้นมะพร้าวล้มทับเจ้าของสวนกล้วยไม้ | เช้านี้ที่หมอชิต&nbsp;&nbsp;YouTube",
-      "is_priority_outlet": false,
-      "id": "8a59113eebab",
-      "title_en": "ฝนฟ้าอากาศเช้านี้ 19 ส.ค.69 | สลด ต้นมะพร้าวล้มทับเจ้าของสวนกล้วยไม้ | เช้านี้ที่หมอชิต - YouTube",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-19T11:16:33.827592+00:00"
     }
   ],
-  "last_updated": "2026-12-16T10:06:46.330864+00:00",
+  "last_updated": "2026-12-16T15:41:54.153654+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-25T20:18:03.363167+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-11-26T04:45:28.581246+00:00",
       "new_articles": 0
@@ -7304,6 +7300,10 @@
     },
     {
       "timestamp": "2026-12-16T10:06:46.330864+00:00",
+      "new_articles": 1
+    },
+    {
+      "timestamp": "2026-12-16T15:41:54.153654+00:00",
       "new_articles": 1
     }
   ]
