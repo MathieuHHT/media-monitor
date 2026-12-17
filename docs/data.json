@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "ทำไมเราควรขุดลอกดินเลน ในสวนมะพร้าวน้ำหอมของเรา - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DUllwZGR0TFM3dnE0U1dMXzBRRkxnS0Z5UGp2d3o1a1hqOFdTZC1JQV9UOGs0cFYwVDVQbHN4S2dVSEg5T293LWRhVXZ5UHkzU0FCaA?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 00:00:14 GMT",
+      "source": "YouTube",
+      "description_original": "ทำไมเราควรขุดลอกดินเลน ในสวนมะพร้าวน้ำหอมของเรา&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "85ed20907217",
+      "title_en": "ทำไมเราควรขุดลอกดินเลน ในสวนมะพร้าวน้ำหอมของเรา - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-17T11:19:29.677344+00:00"
+    },
+    {
       "title_original": "บุกเบิกที่ดินเตรียมทำสวนมะพร้าวน้ำหอมกลางหุบเขา [อาข่าน้อย] - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ua0hQbW1mQnhfMEw4ckJjQWNqaF9nT0pxQ2R1enNQN2NoODFMdjNIbF9HZkQwV1FaQ1ZkUWhFVk45MEM0QXJENzZWYWRvNjNIM09wXzR3?oc=5",
       "pub_date": "Wed, 16 Dec 2026 12:10:27 GMT",
@@ -7048,36 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-19T11:16:33.827592+00:00"
-    },
-    {
-      "title_original": "‘ศุภจี’ ลุยบ้านแพ้ว เร่งตั้งล้งชุมชนมะพร้าวน้ำหอมเพิ่ม 12 แห่ง - The Bangkok Insight",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KN1JFNUFDM1FZQnZUcTdmVHpaUFpuQ091ZVFzTWtMVm5jMUxHeFNrSlE5dmZlWkFrcjlTN3F1X1pzQ1ExWWZtbkpvR1MzUFBRbW5ZejNGRVJPR3M3VUc0SUtWNDBiN2h0eU1KNGdlQ1hnMkFO?oc=5",
-      "pub_date": "Sun, 16 Aug 2026 08:38:53 GMT",
-      "source": "The Bangkok Insight",
-      "description_original": "‘ศุภจี’ ลุยบ้านแพ้ว เร่งตั้งล้งชุมชนมะพร้าวน้ำหอมเพิ่ม 12 แห่ง&nbsp;&nbsp;The Bangkok Insight",
-      "is_priority_outlet": false,
-      "id": "5f9caff93a3c",
-      "title_en": "‘ศุภจี’ ลุยบ้านแพ้ว เร่งตั้งล้งชุมชนมะพร้าวน้ำหอมเพิ่ม 12 แห่ง - The Bangkok Insight",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-19T11:16:33.827592+00:00"
     }
   ],
-  "last_updated": "2026-12-17T03:05:22.318142+00:00",
+  "last_updated": "2026-12-17T11:19:29.677344+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-26T04:45:28.581246+00:00",
-      "new_articles": 0
-    },
-    {
-      "timestamp": "2026-11-26T14:34:35.851017+00:00",
-      "new_articles": 2
-    },
-    {
-      "timestamp": "2026-11-26T19:55:26.183543+00:00",
-      "new_articles": 3
-    },
     {
       "timestamp": "2026-11-27T04:51:54.951421+00:00",
       "new_articles": 0
@@ -7313,6 +7301,10 @@
     {
       "timestamp": "2026-12-17T03:05:22.318157+00:00",
       "new_articles": 0
+    },
+    {
+      "timestamp": "2026-12-17T11:19:29.677344+00:00",
+      "new_articles": 1
     }
   ]
 }
