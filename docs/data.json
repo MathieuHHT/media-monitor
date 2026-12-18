@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "งาน FHC Shanghai Global Food Trade Show 2026 - กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4RVNMenNFNXB4U2owdXFwUjcya0RUaDJnRTlLWlU2UmdZaXZiNGZNbkpybzZBV1VDXzVTSlVNaWJFdG1vbVZ2TlM5YTh3ZkhHbWhoR2xPdzd1LTZWS2RDNGNB?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 08:34:00 GMT",
+      "source": "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
+      "description_original": "งาน FHC Shanghai Global Food Trade Show 2026&nbsp;&nbsp;กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
+      "is_priority_outlet": false,
+      "id": "0f41b1b62f20",
+      "title_en": "งาน FHC Shanghai Global Food Trade Show 2026 - กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-18T16:33:16.336445+00:00"
+    },
+    {
       "title_original": "เค้กมะพร้าวน้ำหอม สอดไส้เนยมะพร้าว เนื้อนุ่ม ไม่หวานมาก #เค้กมะพร้าวน้ำหอม#เค้กหนองพงนก#ชิฟฟ่อนเค้ก - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yOGV6TXdLX0hYTkpwYXpGX0wxMkRibnNyak9MeGxzZWdKeHR1clhuVGE1NVBvZ0ZkTHQ2WTZrMUEtUU4yazcySlFRUVFEZi12aFE?oc=5",
       "pub_date": "Thu, 17 Dec 2026 13:21:12 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-19T23:25:14.510741+00:00"
-    },
-    {
-      "title_original": "\"ล้งสิริวัฒน์\"มั่นใจมะพร้าวน้ำหอมสงขลา คุณภาพไม่เป็นสองรองใคร - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVMl9qcTJFVHRxNXlVeERxTFFubHdJZ0hvbWYxWVhCUWQ0MEcxZnJJb25mSFVwUV9ENXJ3QjRPdVBZNkhmbGZ1X1JoRzVJazdZNUM1bml3?oc=5",
-      "pub_date": "Tue, 18 Aug 2026 05:27:38 GMT",
-      "source": "YouTube",
-      "description_original": "\"ล้งสิริวัฒน์\"มั่นใจมะพร้าวน้ำหอมสงขลา คุณภาพไม่เป็นสองรองใคร&nbsp;&nbsp;YouTube",
-      "is_priority_outlet": false,
-      "id": "f89242fa024a",
-      "title_en": "\"ล้งสิริวัฒน์\"มั่นใจมะพร้าวน้ำหอมสงขลา คุณภาพไม่เป็นสองรองใคร - YouTube",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-19T23:25:14.510741+00:00"
     }
   ],
-  "last_updated": "2026-12-18T10:51:51.714578+00:00",
+  "last_updated": "2026-12-18T16:33:16.336445+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-28T04:36:32.543313+00:00",
-      "new_articles": 0
-    },
     {
       "timestamp": "2026-11-28T13:45:03.633631+00:00",
       "new_articles": 1
@@ -7304,6 +7300,10 @@
     },
     {
       "timestamp": "2026-12-18T10:51:51.714578+00:00",
+      "new_articles": 1
+    },
+    {
+      "timestamp": "2026-12-18T16:33:16.336445+00:00",
       "new_articles": 1
     }
   ]
