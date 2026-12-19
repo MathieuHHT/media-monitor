@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "◣ETV◢ สถานีอาชีพ (ปี 3) ตอนที่ 22 การปลูกมะพร้าวกะทิ - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MTBURlh6SVBKOW1BLUhvWXNZR0c0c2djUXBhLXYwbGszOGtrT2xRT2JmOHg4bkttd0Vsa2R4MXF6SmpfYW5mOVNxbVZqSjE3NkZJUmx3?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 05:57:50 GMT",
+      "source": "YouTube",
+      "description_original": "◣ETV◢ สถานีอาชีพ (ปี 3) ตอนที่ 22 การปลูกมะพร้าวกะทิ&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "8dd048bee45c",
+      "title_en": "◣ETV◢ สถานีอาชีพ (ปี 3) ตอนที่ 22 การปลูกมะพร้าวกะทิ - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-19T15:38:51.189054+00:00"
+    },
+    {
       "title_original": "งาน FHC Shanghai Global Food Trade Show 2026 - กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4RVNMenNFNXB4U2owdXFwUjcya0RUaDJnRTlLWlU2UmdZaXZiNGZNbkpybzZBV1VDXzVTSlVNaWJFdG1vbVZ2TlM5YTh3ZkhHbWhoR2xPdzd1LTZWS2RDNGNB?oc=5",
       "pub_date": "Fri, 18 Dec 2026 08:34:00 GMT",
@@ -7048,36 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-20T11:18:05.569559+00:00"
-    },
-    {
-      "title_original": "สนธิกำลังบุกทลายนอมินีต่างชาติ เปิด 60 บริษัทผิดกฎหมาย “เนอสเซอรี่ - พูลวิลล่าหรู - ธุรกิจวีซ่า” โยงที่ดินพันล้าน หมายจับต่างชาติ 62 ราย | สวพ.FM91 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xWTMyRU4tMjNJb216cTJ3OFZucDdTdGktY1l2WjQ0cHZRUmdTenROYUFsYlNJalRFbkRHTHVsUzJ2N3BhY3BPYWhLbURET0djYkhYSnZR?oc=5",
-      "pub_date": "Sat, 15 Aug 2026 04:29:34 GMT",
-      "source": "LINE TODAY",
-      "description_original": "สนธิกำลังบุกทลายนอมินีต่างชาติ เปิด 60 บริษัทผิดกฎหมาย “เนอสเซอรี่ - พูลวิลล่าหรู - ธุรกิจวีซ่า” โยงที่ดินพันล้าน หมายจับต่างชาติ 62 ราย | สวพ.FM91&nbsp;&nbsp;LINE TODAY",
-      "is_priority_outlet": false,
-      "id": "a6de8e1d0e24",
-      "title_en": "สนธิกำลังบุกทลายนอมินีต่างชาติ เปิด 60 บริษัทผิดกฎหมาย “เนอสเซอรี่ - พูลวิลล่าหรู - ธุรกิจวีซ่า” โยงที่ดินพันล้าน หมายจับต่างชาติ 62 ราย | สวพ.FM91 - LINE TODAY",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-19T23:25:14.510741+00:00"
     }
   ],
-  "last_updated": "2026-12-19T10:23:22.371786+00:00",
+  "last_updated": "2026-12-19T15:38:51.189054+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-28T13:45:03.633631+00:00",
-      "new_articles": 1
-    },
-    {
-      "timestamp": "2026-11-28T18:35:50.621950+00:00",
-      "new_articles": 0
-    },
-    {
-      "timestamp": "2026-11-29T03:34:00.594749+00:00",
-      "new_articles": 0
-    },
     {
       "timestamp": "2026-11-29T13:52:00.257883+00:00",
       "new_articles": 2
@@ -7313,6 +7301,10 @@
     {
       "timestamp": "2026-12-19T10:23:22.371803+00:00",
       "new_articles": 0
+    },
+    {
+      "timestamp": "2026-12-19T15:38:51.189054+00:00",
+      "new_articles": 1
     }
   ]
 }
