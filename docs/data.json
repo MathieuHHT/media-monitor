@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "การปอกมะพร้าวโดยใช้เครื่องมือช่วยด้วย‼️งานไวขึ้นเป็น100เท่า #แม็กมะพร้าวน้ำหอม #streetfood - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43dEo1cmtPbjI0Yk1GXzBMd0JmTHdjVkpnMVplSWdaRGRjOHFBdUFIQXkzNEQ5S3BrcW5yOXJ2Nm5VR0d2WElINFIzTXRZbjNjNFNsVw?oc=5",
+      "pub_date": "Sun, 20 Dec 2026 11:02:34 GMT",
+      "source": "YouTube",
+      "description_original": "การปอกมะพร้าวโดยใช้เครื่องมือช่วยด้วย‼️งานไวขึ้นเป็น100เท่า #แม็กมะพร้าวน้ำหอม #streetfood&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "40beb723d60d",
+      "title_en": "การปอกมะพร้าวโดยใช้เครื่องมือช่วยด้วย‼️งานไวขึ้นเป็น100เท่า #แม็กมะพร้าวน้ำหอม #streetfood - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-20T15:54:29.062723+00:00"
+    },
+    {
       "title_original": "เค้กมะพร้าวน้ำหอม สอดไส้เนยมะพร้าว เนื้อนุ่ม ไม่หวานมาก #เค้กมะพร้าวน้ำหอม#เค้กหนองพงนก#ชิฟฟ่อนเค้ก - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZNkgxR1dVYlp1Tk9xZjhwaTdHOW11QW1tYjBXVWlpeDNnbHZ5bFAxM0FxaklLaEEydTNvWW8wY1BLZmp4QWJPd1I4UFNYTWN1aE9Beg?oc=5",
       "pub_date": "Thu, 17 Dec 2026 13:21:12 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-21T23:26:49.047954+00:00"
-    },
-    {
-      "title_original": "มะพร้าวน้ำหอมต้นเตี้ย ชุด 5 ต้น - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qay1MWUZvODNudTRvMmNoUHJ2MkVkSWo1aWtmTlotZFlCYkhGYWkyVlljSUZpQzN2YW5CSGxSV0dzX3h4dUZRNGZyZzN2UzdRVEZkRg?oc=5",
-      "pub_date": "Sun, 16 Aug 2026 12:13:23 GMT",
-      "source": "YouTube",
-      "description_original": "มะพร้าวน้ำหอมต้นเตี้ย ชุด 5 ต้น&nbsp;&nbsp;YouTube",
-      "is_priority_outlet": false,
-      "id": "900dddb9860e",
-      "title_en": "มะพร้าวน้ำหอมต้นเตี้ย ชุด 5 ต้น - YouTube",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-21T23:26:49.047954+00:00"
     }
   ],
-  "last_updated": "2026-12-20T10:29:24.846125+00:00",
+  "last_updated": "2026-12-20T15:54:29.062723+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-30T04:00:50.323759+00:00",
-      "new_articles": 0
-    },
     {
       "timestamp": "2026-11-30T16:21:21.790446+00:00",
       "new_articles": 0
@@ -7305,6 +7301,10 @@
     {
       "timestamp": "2026-12-20T10:29:24.846125+00:00",
       "new_articles": 2
+    },
+    {
+      "timestamp": "2026-12-20T15:54:29.062723+00:00",
+      "new_articles": 1
     }
   ]
 }
