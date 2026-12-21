@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "Aromatic Coconut|มะพร้าวน้ำหอม|ปลอกมะพร้าวน้ำหอมให้ดู|Fragrant Coconut - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IZG45cmxESFl2M0VVbXhnaFFmUkFQRE9TYURsS0ZmX3R1VTQ0M0J1Zmw1ZFU4cUJLWmZIU3RhSkVfT1VoQnl4TlBTOVB3WHVRalF4YTJR?oc=5",
+      "pub_date": "Sun, 20 Dec 2026 06:06:53 GMT",
+      "source": "YouTube",
+      "description_original": "Aromatic Coconut|มะพร้าวน้ำหอม|ปลอกมะพร้าวน้ำหอมให้ดู|Fragrant Coconut&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "37aa4f60a9c6",
+      "title_en": "Aromatic Coconut|มะพร้าวน้ำหอม|ปลอกมะพร้าวน้ำหอมให้ดู|Fragrant Coconut - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-21T12:26:48.240035+00:00"
+    },
+    {
       "title_original": "มาเก็บผลไม้หลังบ้านจะเอาไปไหนส้มโอพันธุ์นี้ลูกใหญ่เท่ากันกับลูกมะพร้าวเนื้อเยอะหวานฉ่ำ - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wVm5UMWZaSzE5Wi0zenZHczJ1Ml9NRFZxY1VYLU5zTno2V3BtdmszbWJlTzE2WFBJRVJDZDZ5dVRfTkVUWEJfSWEzbTJkdDBvZXJkR0Z3?oc=5",
       "pub_date": "Fri, 18 Dec 2026 07:18:41 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-22T23:23:48.440751+00:00"
-    },
-    {
-      "title_original": "มาลุ้นกันมะพร้าวน้ำหอมของน้าแตปลูกจะอร่อย - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RdWhyc0JXRnNnVHBDeUliNl9vNm4xQ2h2N1pkRkJTQ0xLclNQeHpkRUVpWHFFM0pfeXZ1RWllanVtQ3RKdnRKMnppY1VPUVVfT3ZNY0JR?oc=5",
-      "pub_date": "Sat, 22 Aug 2026 04:01:39 GMT",
-      "source": "YouTube",
-      "description_original": "มาลุ้นกันมะพร้าวน้ำหอมของน้าแตปลูกจะอร่อย&nbsp;&nbsp;YouTube",
-      "is_priority_outlet": false,
-      "id": "1bf8183b2823",
-      "title_en": "มาลุ้นกันมะพร้าวน้ำหอมของน้าแตปลูกจะอร่อย - YouTube",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-22T05:16:30.299942+00:00"
     }
   ],
-  "last_updated": "2026-12-21T01:54:29.794460+00:00",
+  "last_updated": "2026-12-21T12:26:48.240035+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-30T23:49:16.821454+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-12-01T11:35:13.680738+00:00",
       "new_articles": 3
@@ -7304,6 +7300,10 @@
     },
     {
       "timestamp": "2026-12-21T01:54:29.794460+00:00",
+      "new_articles": 1
+    },
+    {
+      "timestamp": "2026-12-21T12:26:48.240035+00:00",
       "new_articles": 1
     }
   ]
