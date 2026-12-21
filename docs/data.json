@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "มาเก็บผลไม้หลังบ้านจะเอาไปไหนส้มโอพันธุ์นี้ลูกใหญ่เท่ากันกับลูกมะพร้าวเนื้อเยอะหวานฉ่ำ - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wVm5UMWZaSzE5Wi0zenZHczJ1Ml9NRFZxY1VYLU5zTno2V3BtdmszbWJlTzE2WFBJRVJDZDZ5dVRfTkVUWEJfSWEzbTJkdDBvZXJkR0Z3?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 07:18:41 GMT",
+      "source": "YouTube",
+      "description_original": "มาเก็บผลไม้หลังบ้านจะเอาไปไหนส้มโอพันธุ์นี้ลูกใหญ่เท่ากันกับลูกมะพร้าวเนื้อเยอะหวานฉ่ำ&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "60391b658d7b",
+      "title_en": "มาเก็บผลไม้หลังบ้านจะเอาไปไหนส้มโอพันธุ์นี้ลูกใหญ่เท่ากันกับลูกมะพร้าวเนื้อเยอะหวานฉ่ำ - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-21T01:54:29.794460+00:00"
+    },
+    {
       "title_original": "การปอกมะพร้าวโดยใช้เครื่องมือช่วยด้วย‼️งานไวขึ้นเป็น100เท่า #แม็กมะพร้าวน้ำหอม #streetfood - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43dEo1cmtPbjI0Yk1GXzBMd0JmTHdjVkpnMVplSWdaRGRjOHFBdUFIQXkzNEQ5S3BrcW5yOXJ2Nm5VR0d2WElINFIzTXRZbjNjNFNsVw?oc=5",
       "pub_date": "Sun, 20 Dec 2026 11:02:34 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-22T05:16:30.299942+00:00"
-    },
-    {
-      "title_original": "‘ศุภจี’ ลุยบ้านแพ้ว เร่งตั้งล้งชุมชนมะพร้าวน้ำหอมเพิ่ม 12 แห่ง | The Bangkok Insight - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhdm9hQ3FrM0VpaWk1SDFCbE5yQ0FmQnA5aVRWOEJaZjRSNEVBUEcySmxJeUtaNkdRbFA3NFRFT1pCWEFvMGVfejBNdGFRbnd1TTFiNDBR?oc=5",
-      "pub_date": "Sun, 16 Aug 2026 08:44:52 GMT",
-      "source": "LINE TODAY",
-      "description_original": "‘ศุภจี’ ลุยบ้านแพ้ว เร่งตั้งล้งชุมชนมะพร้าวน้ำหอมเพิ่ม 12 แห่ง | The Bangkok Insight&nbsp;&nbsp;LINE TODAY",
-      "is_priority_outlet": false,
-      "id": "8e7b95a554b3",
-      "title_en": "‘ศุภจี’ ลุยบ้านแพ้ว เร่งตั้งล้งชุมชนมะพร้าวน้ำหอมเพิ่ม 12 แห่ง | The Bangkok Insight - LINE TODAY",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-21T23:26:49.047954+00:00"
     }
   ],
-  "last_updated": "2026-12-20T15:54:29.062723+00:00",
+  "last_updated": "2026-12-21T01:54:29.794460+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-11-30T16:21:21.790446+00:00",
-      "new_articles": 0
-    },
     {
       "timestamp": "2026-11-30T23:49:16.821454+00:00",
       "new_articles": 1
@@ -7304,6 +7300,10 @@
     },
     {
       "timestamp": "2026-12-20T15:54:29.062723+00:00",
+      "new_articles": 1
+    },
+    {
+      "timestamp": "2026-12-21T01:54:29.794460+00:00",
       "new_articles": 1
     }
   ]
