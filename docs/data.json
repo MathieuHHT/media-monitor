@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "กรมทรัพย์สินฯ ปลดล็อก SMEs จดเครื่องหมายการค้า 6 เดือน ดัน GI ไทยสู่ตลาด - Head Topics",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42Y0ZZc2x0anpiWlhxbFItRExSU3R6MDJUQ244RzZPYkM5cFFzakFWREk3dG5yV0VOX2M5Q0xZMUpkdmNramo1U3NxRXNPX3Jwby1BSFA2MzRXcnQyR0xIRHVFXzBsQVdjUGZ2UDVn?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 14:04:00 GMT",
+      "source": "Head Topics",
+      "description_original": "กรมทรัพย์สินฯ ปลดล็อก SMEs จดเครื่องหมายการค้า 6 เดือน ดัน GI ไทยสู่ตลาด&nbsp;&nbsp;Head Topics",
+      "is_priority_outlet": false,
+      "id": "134df0ed5c84",
+      "title_en": "กรมทรัพย์สินฯ ปลดล็อก SMEs จดเครื่องหมายการค้า 6 เดือน ดัน GI ไทยสู่ตลาด - Head Topics",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-22T17:46:58.508713+00:00"
+    },
+    {
       "title_original": "“ศุภจี” นำทีมพาณิชย์หนุนผู้ประกอบการชุมชนในงาน OTOP City 2026 ยกระดับสินค้าไทย เพิ่มมูลค่า ขยายตลาด สร้างรายได้สู่ชุมชน - กระทรวงพาณิชย์",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ieVdXeVUxdHVJRTE5X0h2T0Z6VkdGdi1nb0F1eE82anU4REJ4OFlOclAxLTdGTkdHcEJ1c0FFYUpBQk5VS1dad0pOX2kxendHZk9ZcFh3aC0tMzd4UTFwOGJnSkRhR25H?oc=5",
       "pub_date": "Tue, 22 Dec 2026 03:38:34 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-24T05:28:25.598395+00:00"
-    },
-    {
-      "title_original": "พาณิชย์ตรวจเข้ม ‘น้ำมะพร้าวปลอมปน’ ลุยสแกน 4 จังหวัดแหล่งผลิต แบรนด์ ‘อีฟ’ ชี้ปีนี้อุตสาหกรรมเจอ 2 เด้ง ผลผลิตล้น-พิษสงครามกดตลาด - thestandard.co",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BTGxzZzNyXzlzU25BdS1aYzVheUtnMy12VTlMN3FOS3lHSjRQZFNoVmtZRUMzN1VhZkdOQVF6ZEhUb2hIZHhGbjM2RUNvOGVZUmREeUVJa1lGODJHaGhtcU5FS1J3UEVjN0dPajY2R3FoUQ?oc=5",
-      "pub_date": "Sun, 23 Aug 2026 11:16:31 GMT",
-      "source": "thestandard.co",
-      "description_original": "พาณิชย์ตรวจเข้ม ‘น้ำมะพร้าวปลอมปน’ ลุยสแกน 4 จังหวัดแหล่งผลิต แบรนด์ ‘อีฟ’ ชี้ปีนี้อุตสาหกรรมเจอ 2 เด้ง ผลผลิตล้น-พิษสงครามกดตลาด&nbsp;&nbsp;thestandard.co",
-      "is_priority_outlet": false,
-      "id": "d276f8163e43",
-      "title_en": "พาณิชย์ตรวจเข้ม ‘น้ำมะพร้าวปลอมปน’ ลุยสแกน 4 จังหวัดแหล่งผลิต แบรนด์ ‘อีฟ’ ชี้ปีนี้อุตสาหกรรมเจอ 2 เด้ง ผลผลิตล้น-พิษสงครามกดตลาด - thestandard.co",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-23T23:23:52.419583+00:00"
     }
   ],
-  "last_updated": "2026-12-22T12:16:46.857212+00:00",
+  "last_updated": "2026-12-22T17:46:58.508713+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-12-02T18:02:02.435433+00:00",
-      "new_articles": 2
-    },
     {
       "timestamp": "2026-12-03T04:26:42.757410+00:00",
       "new_articles": 4
@@ -7305,6 +7301,10 @@
     {
       "timestamp": "2026-12-22T12:16:46.857212+00:00",
       "new_articles": 7
+    },
+    {
+      "timestamp": "2026-12-22T17:46:58.508713+00:00",
+      "new_articles": 1
     }
   ]
 }
