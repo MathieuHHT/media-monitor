@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "ฟื้นฟูต้นมะพร้าวน้ำหอมให้กลับมาลูกดกด้วยแนวทางอินทรีย์ - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01VC11ZFZ2N2laU2hzdGV2ZEh6ZzRqS2wwRUVlbnFVRy0tN3BnUW5LM1JpZUJUbEIwY3NnTnk3OGJxNC0zcHB6UXMzM1BMR2hDQWRZVA?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 00:00:12 GMT",
+      "source": "YouTube",
+      "description_original": "ฟื้นฟูต้นมะพร้าวน้ำหอมให้กลับมาลูกดกด้วยแนวทางอินทรีย์&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "a72b218f0220",
+      "title_en": "ฟื้นฟูต้นมะพร้าวน้ำหอมให้กลับมาลูกดกด้วยแนวทางอินทรีย์ - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-23T03:10:02.516305+00:00"
+    },
+    {
       "title_original": "กรมทรัพย์สินฯ ปลดล็อก SMEs จดเครื่องหมายการค้า 6 เดือน ดัน GI ไทยสู่ตลาด - Head Topics",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42Y0ZZc2x0anpiWlhxbFItRExSU3R6MDJUQ244RzZPYkM5cFFzakFWREk3dG5yV0VOX2M5Q0xZMUpkdmNramo1U3NxRXNPX3Jwby1BSFA2MzRXcnQyR0xIRHVFXzBsQVdjUGZ2UDVn?oc=5",
       "pub_date": "Tue, 22 Dec 2026 14:04:00 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-24T11:18:16.728969+00:00"
-    },
-    {
-      "title_original": "#ขนมเข่งมันม่วงมะพร้าวอ่อน - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43V01lamh3Z1FabUJVRGlDcXVjWWM5b0lUNlM2OGZ6UDZHRzNBVGJnQ2xRemdrNkFKT1U4azlwbDdmVUFjbnBTRmRsU0FlYmlYZWNXaDl3?oc=5",
-      "pub_date": "Fri, 21 Aug 2026 08:39:26 GMT",
-      "source": "YouTube",
-      "description_original": "#ขนมเข่งมันม่วงมะพร้าวอ่อน&nbsp;&nbsp;YouTube",
-      "is_priority_outlet": false,
-      "id": "5dd09aeeb744",
-      "title_en": "#ขนมเข่งมันม่วงมะพร้าวอ่อน - YouTube",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-24T05:28:25.598395+00:00"
     }
   ],
-  "last_updated": "2026-12-22T17:46:58.508713+00:00",
+  "last_updated": "2026-12-23T03:10:02.516305+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-12-03T04:26:42.757410+00:00",
-      "new_articles": 4
-    },
     {
       "timestamp": "2026-12-03T13:00:42.194703+00:00",
       "new_articles": 3
@@ -7304,6 +7300,10 @@
     },
     {
       "timestamp": "2026-12-22T17:46:58.508713+00:00",
+      "new_articles": 1
+    },
+    {
+      "timestamp": "2026-12-23T03:10:02.516305+00:00",
       "new_articles": 1
     }
   ]
