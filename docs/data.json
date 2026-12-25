@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "บัวลอยเผือกแก้วมะพร้าวอ่อน - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TaTNwelVObURUTWotYXhXS3VsbGF2c2RMbXRocGwzT09PcWRfZVdvTHZ3ZGRiS3J1RlZVRzFHMHJmOHBOZnZ2Qm1mT3NsVk9ib19XaVpB?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 05:15:18 GMT",
+      "source": "YouTube",
+      "description_original": "บัวลอยเผือกแก้วมะพร้าวอ่อน&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "ac3b215a8435",
+      "title_en": "บัวลอยเผือกแก้วมะพร้าวอ่อน - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-25T02:55:35.430693+00:00"
+    },
+    {
       "title_original": "(19 ธ.ค.2569) เรียนรู้เรื่อง \"มะพร้าว\" อ.ธงชนะ พรหมมิ//สามอาชีพฯ - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjV2NidWlvbmRqTGFVdUhETE1hcXVwdnVjTGJCVVR5OVNBQ0RXekNIclkwWDA5WWxMMEJZN2xWTUxsM1lrZ05HdzFSMUtzZ2d2NXFpT01B?oc=5",
       "pub_date": "Sun, 20 Dec 2026 02:44:43 GMT",
@@ -7048,36 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-24T23:24:48.245782+00:00"
-    },
-    {
-      "title_original": "“พาณิชย์” ดัน 6 GI ไทยบุกสิงคโปร์ ขายทะลุ 5 ล้าน–จับคู่ธุรกิจ 30 ล้าน | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XUU5XRHJLZkY1d1ZhLWNGV1Z6MFB3Y2RJbVdXUnRVM1JfdEViSXZwTDk3QVJSVXA1TmNHaF9GSXoyYzJITU1VRFRlTkM2MkltLVFCWml3?oc=5",
-      "pub_date": "Mon, 24 Aug 2026 19:48:35 GMT",
-      "source": "LINE TODAY",
-      "description_original": "“พาณิชย์” ดัน 6 GI ไทยบุกสิงคโปร์ ขายทะลุ 5 ล้าน–จับคู่ธุรกิจ 30 ล้าน | ข่าวหุ้นธุรกิจ&nbsp;&nbsp;LINE TODAY",
-      "is_priority_outlet": false,
-      "id": "a9ba0cd0b825",
-      "title_en": "“พาณิชย์” ดัน 6 GI ไทยบุกสิงคโปร์ ขายทะลุ 5 ล้าน–จับคู่ธุรกิจ 30 ล้าน | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-24T23:24:48.245782+00:00"
     }
   ],
-  "last_updated": "2026-12-24T17:29:21.728889+00:00",
+  "last_updated": "2026-12-25T02:55:35.430693+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-12-04T11:27:47.927461+00:00",
-      "new_articles": 4
-    },
-    {
-      "timestamp": "2026-12-04T19:30:47.552838+00:00",
-      "new_articles": 1
-    },
-    {
-      "timestamp": "2026-12-05T04:08:34.036443+00:00",
-      "new_articles": 2
-    },
     {
       "timestamp": "2026-12-05T13:54:22.684130+00:00",
       "new_articles": 2
@@ -7313,6 +7301,10 @@
     {
       "timestamp": "2026-12-24T17:29:21.728903+00:00",
       "new_articles": 0
+    },
+    {
+      "timestamp": "2026-12-25T02:55:35.430693+00:00",
+      "new_articles": 1
     }
   ]
 }
