@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "อร่อยได้บุญ หลวงพ่อแดงเปิดเตานึ่งสังขยามะพร้าวอ่อน 3 น้ำ ดันทุนเรียนฟรีปริญญาตรี - banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjV0lLWFNMcklXQ3o4SDhoMkhZV3VjVE5YYWhNYTRNTHd3d2lUVEkzelp4ZUZwSWRnYjkwU1JVLU9qUngxT3c3U2dLUmdDWUVaNTkzMWVJYUY?oc=5",
+      "pub_date": "Sat, 26 Dec 2026 06:52:00 GMT",
+      "source": "banmuang.co.th",
+      "description_original": "อร่อยได้บุญ หลวงพ่อแดงเปิดเตานึ่งสังขยามะพร้าวอ่อน 3 น้ำ ดันทุนเรียนฟรีปริญญาตรี&nbsp;&nbsp;banmuang.co.th",
+      "is_priority_outlet": true,
+      "id": "0ea2b734634d",
+      "title_en": "อร่อยได้บุญ หลวงพ่อแดงเปิดเตานึ่งสังขยามะพร้าวอ่อน 3 น้ำ ดันทุนเรียนฟรีปริญญาตรี - banmuang.co.th",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-26T11:20:50.514730+00:00"
+    },
+    {
       "title_original": "DIP จับมือ The Cloud ขน ‘ข้าว-กาแฟ GI ไทย’ ร่วมเทศกาลใหญ่ส่งท้ายปี - แนวหน้า",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jbUpldDF1Y3FZVXBleHZCUEhtLUk4WUQ1ZTdUUWFXQmRGQ0VrUE96TEJoYV9OMXBOMEYya3RrY3h1R2IwMHVfVUJlQUpLdzgzX2NBdzNobHFsS1U?oc=5",
       "pub_date": "Fri, 25 Dec 2026 14:17:23 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-25T23:27:06.427376+00:00"
-    },
-    {
-      "title_original": "“ศุภจี” พอใจ 90 วันพาณิชย์ เปิดยุทธศาสตร์ 7 ก้าวปี 70 เร่งปิด ART–ดันส่งออกโตสองหลัก - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEa2E4cVJBTjNSd0xIWWYzWTdUM3ZleTdpR0JacXZIMHJtckxnTm9BYTNXMTdfcnNuZDB0TWt6bXZmV0gtMks2aTFEOWZBZUYxMFRBR0JR?oc=5",
-      "pub_date": "Mon, 24 Aug 2026 12:27:44 GMT",
-      "source": "LINE TODAY",
-      "description_original": "“ศุภจี” พอใจ 90 วันพาณิชย์ เปิดยุทธศาสตร์ 7 ก้าวปี 70 เร่งปิด ART–ดันส่งออกโตสองหลัก&nbsp;&nbsp;LINE TODAY",
-      "is_priority_outlet": false,
-      "id": "722416743a89",
-      "title_en": "“ศุภจี” พอใจ 90 วันพาณิชย์ เปิดยุทธศาสตร์ 7 ก้าวปี 70 เร่งปิด ART–ดันส่งออกโตสองหลัก - LINE TODAY",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-25T11:18:13.284328+00:00"
     }
   ],
-  "last_updated": "2026-12-26T02:48:27.025729+00:00",
+  "last_updated": "2026-12-26T11:20:50.514730+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-12-06T14:02:51.625930+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-12-06T18:58:23.538577+00:00",
       "new_articles": 3
@@ -7305,6 +7301,10 @@
     {
       "timestamp": "2026-12-26T02:48:27.025729+00:00",
       "new_articles": 2
+    },
+    {
+      "timestamp": "2026-12-26T11:20:50.514730+00:00",
+      "new_articles": 1
     }
   ]
 }
