@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "ไขกลยุทธ์ ‘ทำธุรกิจเจาะคนรุ่นใหม่’ ต้องทลายกรอบธุรกิจเดิม คุกกี้กล่องแดงในตำนาน ผุดน้ำหอมกลิ่นเนย - springnews",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBibnBPVzFrZEJSaU11YWdQdDFHc1NYZW1NNDR5ZUFtYUZfNDdnNlh6VE5fZFRueXhWbTR5TDVQNVRpcjJkUUs2ckhnZ1BobWx4enpvbWxXckVjNTk5X0VfV0h6TkZ2TDJfTG9GS1JYc2tEWmtWUl9jaEhn?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 06:54:00 GMT",
+      "source": "springnews",
+      "description_original": "ไขกลยุทธ์ ‘ทำธุรกิจเจาะคนรุ่นใหม่’ ต้องทลายกรอบธุรกิจเดิม คุกกี้กล่องแดงในตำนาน ผุดน้ำหอมกลิ่นเนย&nbsp;&nbsp;springnews",
+      "is_priority_outlet": false,
+      "id": "e408e6243b57",
+      "title_en": "ไขกลยุทธ์ ‘ทำธุรกิจเจาะคนรุ่นใหม่’ ต้องทลายกรอบธุรกิจเดิม คุกกี้กล่องแดงในตำนาน ผุดน้ำหอมกลิ่นเนย - springnews",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-27T02:20:37.817645+00:00"
+    },
+    {
       "title_original": "ขุดซอยร่องสวนมะพร้าว งบไม่ถึงแสน! ผ่านไป 3 เดือน 20 วันเป็นอย่างไร? | ลาดยาว นครสวรรค์ - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzeVBsWFFwaE4wWlpqVHk1N3ZlbUxUZzBtRU5IMEJmTkxWdW01NktjN0hLWXI5SXdHRkprY0s4QlNGc3Y0T3Y0YTRoZUh1SFVFSk9OQ2hn?oc=5",
       "pub_date": "Sat, 26 Dec 2026 14:01:36 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-26T05:22:21.455238+00:00"
-    },
-    {
-      "title_original": "ไหว้เจ้าแบบใหม่แบบสับ!! #วุ้นหัวหมู #วุ้นชลบุรี #เค้กวุ้นชลบุรี #วุ้นกะทิมะพร้าวน้ำหอม #ของไหว้มงคล - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zVFlrMGIxc0UtbEVsOEJwUW9xZ3pKRFdmNUQ5WnlkNGZ6SEhsdVBBQVhqNEVVdk1zaEdiT0hPMFU1Mm8yeWI4bjVxN1I2VGhoUFlVYw?oc=5",
-      "pub_date": "Wed, 26 Aug 2026 02:04:20 GMT",
-      "source": "YouTube",
-      "description_original": "ไหว้เจ้าแบบใหม่แบบสับ!! #วุ้นหัวหมู #วุ้นชลบุรี #เค้กวุ้นชลบุรี #วุ้นกะทิมะพร้าวน้ำหอม #ของไหว้มงคล&nbsp;&nbsp;YouTube",
-      "is_priority_outlet": false,
-      "id": "3b7bec019533",
-      "title_en": "ไหว้เจ้าแบบใหม่แบบสับ!! #วุ้นหัวหมู #วุ้นชลบุรี #เค้กวุ้นชลบุรี #วุ้นกะทิมะพร้าวน้ำหอม #ของไหว้มงคล - YouTube",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-26T05:22:21.455238+00:00"
     }
   ],
-  "last_updated": "2026-12-26T16:43:22.995015+00:00",
+  "last_updated": "2026-12-27T02:20:37.817645+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-12-07T04:05:07.298930+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-12-07T16:29:04.573903+00:00",
       "new_articles": 2
@@ -7305,6 +7301,10 @@
     {
       "timestamp": "2026-12-26T16:43:22.995015+00:00",
       "new_articles": 2
+    },
+    {
+      "timestamp": "2026-12-27T02:20:37.817645+00:00",
+      "new_articles": 1
     }
   ]
 }
