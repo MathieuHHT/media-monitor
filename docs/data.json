@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "แจกฟรี 'มะพร้าวน้ำหอม' 36,000 ลูก 6 แหล่งท่องเที่ยว กระตุ้นบริโภค- ช่วยเกษตรกร - bangkokbiznews",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BaFI0dzRQamliejNTVWQzbjc0OW1DdmlSRk9Od01OQ2s0bWRPMFpKT1dodTBVUkw5RVBoN0xZQ29JQWVlRFFHTTZtaWs4ZjU3OE5FVUd2M01pTDlzVGg4UFprWmN6dw?oc=5",
+      "pub_date": "Sat, 26 Dec 2026 13:07:00 GMT",
+      "source": "bangkokbiznews",
+      "description_original": "แจกฟรี 'มะพร้าวน้ำหอม' 36,000 ลูก 6 แหล่งท่องเที่ยว กระตุ้นบริโภค- ช่วยเกษตรกร&nbsp;&nbsp;bangkokbiznews",
+      "is_priority_outlet": false,
+      "id": "34d9206144b4",
+      "title_en": "แจกฟรี 'มะพร้าวน้ำหอม' 36,000 ลูก 6 แหล่งท่องเที่ยว กระตุ้นบริโภค- ช่วยเกษตรกร - bangkokbiznews",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-28T21:16:01.468556+00:00"
+    },
+    {
       "title_original": "เปิดแผนพาณิชย์ปี’70 รุกตลาดจีน แก้โจทย์ขาดดุลการค้า 8.6 หมื่นล้านดอลลาร์ - Head Topics",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rQkRpNEpob3ZlNDM2UHVRSTVFS3EteXdUcnRJS3hRbDBfYWp6dGJnTkktelE2UUd3d0V5NzM4QmMzdkRTQ2FwdFY3bXctWTAyVGdEQlB4T0R4N2VnVjctbDBTUmZZMEtQRUMzdmtR?oc=5",
       "pub_date": "Mon, 28 Dec 2026 07:57:00 GMT",
@@ -7041,35 +7055,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-27T15:58:05.876907+00:00"
-    },
-    {
-      "title_original": "​กรมพัฒน์ได้รางวัล “สำเภา-นาวาทอง” ปี 69 จากผลงานบริการผ่านออนไลน์ครบวงจร - commercenewsagency",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43Smx3VXVBUE5yeEd2c3RiSDFPYWZGcDh0YndRZG5KNmFXc1MtdGY5OGNHRDliNDJGZFZMaW1fUjByajRpSEFQcldYOS11ZXd2dlRrUkphTQ?oc=5",
-      "pub_date": "Thu, 27 Aug 2026 02:05:31 GMT",
-      "source": "commercenewsagency",
-      "description_original": "​กรมพัฒน์ได้รางวัล “สำเภา-นาวาทอง” ปี 69 จากผลงานบริการผ่านออนไลน์ครบวงจร&nbsp;&nbsp;commercenewsagency",
-      "is_priority_outlet": false,
-      "id": "5a6728db84fb",
-      "title_en": "​กรมพัฒน์ได้รางวัล “สำเภา-นาวาทอง” ปี 69 จากผลงานบริการผ่านออนไลน์ครบวงจร - commercenewsagency",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [
-        {
-          "key": "poonpong",
-          "name_en": "Poonpong Naiyanapakorn",
-          "role": "Director General, Department of Business Development",
-          "priority": "high"
-        }
-      ],
-      "first_seen": "2026-08-27T15:58:05.876907+00:00"
     }
   ],
-  "last_updated": "2026-12-28T13:46:11.246079+00:00",
+  "last_updated": "2026-12-28T21:16:01.468556+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-12-08T22:09:07.067308+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-12-09T07:31:52.952301+00:00",
       "new_articles": 3
@@ -7304,6 +7293,10 @@
     },
     {
       "timestamp": "2026-12-28T13:46:11.246079+00:00",
+      "new_articles": 1
+    },
+    {
+      "timestamp": "2026-12-28T21:16:01.468556+00:00",
       "new_articles": 1
     }
   ]
