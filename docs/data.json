@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "มองคนผ่านเลนส์พานั่งรถไฟจิ๋ว ชมสวนมะพร้าว ให้อาหารสัตว์ เที่ยวครบจบในที่เดียว - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FOXU1VXJvYklxQThwRGlSS3ZGZWJMbmg0TG9LU1dLM1hhU19mYXlMSHFLVFdFWURhb09TRi0zaTd4eldGb3pRa080Wmx5U0xQY2tPamhR?oc=5",
+      "pub_date": "Sun, 27 Dec 2026 23:25:38 GMT",
+      "source": "YouTube",
+      "description_original": "มองคนผ่านเลนส์พานั่งรถไฟจิ๋ว ชมสวนมะพร้าว ให้อาหารสัตว์ เที่ยวครบจบในที่เดียว&nbsp;&nbsp;YouTube",
+      "is_priority_outlet": false,
+      "id": "245b1f043997",
+      "title_en": "มองคนผ่านเลนส์พานั่งรถไฟจิ๋ว ชมสวนมะพร้าว ให้อาหารสัตว์ เที่ยวครบจบในที่เดียว - YouTube",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-28T02:42:48.678217+00:00"
+    },
+    {
       "title_original": "“กรมการค้าภายใน” แจกมะพร้าวน้ำหอมฟรี ใน 6 แหล่งท่องเที่ยว เจาะตลาดนักท่องเที่ยวต่างชาติ เพิ่มช่องทางจำหน่ายช่วยเกษตรกรไทยรับปีใหม่ - thailandplus",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YWmczUzlJbmJqV2xXR1VLWmYzUzVfZDlDVm5DdmhOYi12ekF5Z25xbnd5bW43cE9RZTdiTkljRHFDQ3JMMHl3WFY3ZFVGTm9CYlRoaWEtOA?oc=5",
       "pub_date": "Sun, 27 Dec 2026 16:07:56 GMT",
@@ -7048,28 +7062,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-27T15:58:05.876907+00:00"
-    },
-    {
-      "title_original": "นางศุภจี สุธรรมพันธุ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ เป็นประธานการแถลงผลงาน 90 วันของกระทรวงพาณิชย์ เมื่อวันที่ 24 สิงหาคม 2569 ณ กระทรวงพาณิชย์ - moc.go.th",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40aERJbzRUQXhVZEZyaFJXaWJMYnE3TElPUFhoYlhROTQtZUdGSHZGdWlhVDc4R2lKYWdtcmwzMkZ1MkJqOEgxMGVHNmVuRElocEI4WFpiUGJqUEM5dFBURUVfSTNXOVR2RFBWaG5qRl8?oc=5",
-      "pub_date": "Tue, 25 Aug 2026 07:16:08 GMT",
-      "source": "moc.go.th",
-      "description_original": "นางศุภจี สุธรรมพันธุ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ เป็นประธานการแถลงผลงาน 90 วันของกระทรวงพาณิชย์ เมื่อวันที่ 24 สิงหาคม 2569 ณ กระทรวงพาณิชย์&nbsp;&nbsp;moc.go.th",
-      "is_priority_outlet": false,
-      "id": "98eb1a33384f",
-      "title_en": "นางศุภจี สุธรรมพันธุ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ เป็นประธานการแถลงผลงาน 90 วันของกระทรวงพาณิชย์ เมื่อวันที่ 24 สิงหาคม 2569 ณ กระทรวงพาณิชย์ - moc.go.th",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-26T11:19:56.216598+00:00"
     }
   ],
-  "last_updated": "2026-12-27T17:11:51.835708+00:00",
+  "last_updated": "2026-12-28T02:42:48.678217+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-12-08T08:03:04.686351+00:00",
-      "new_articles": 2
-    },
     {
       "timestamp": "2026-12-08T16:03:24.191952+00:00",
       "new_articles": 1
@@ -7305,6 +7301,10 @@
     {
       "timestamp": "2026-12-27T17:11:51.835708+00:00",
       "new_articles": 3
+    },
+    {
+      "timestamp": "2026-12-28T02:42:48.678217+00:00",
+      "new_articles": 1
     }
   ]
 }
