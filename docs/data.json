@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "เปิดแผนพาณิชย์ปี’70 รุกตลาดจีน แก้โจทย์ขาดดุลการค้า 8.6 หมื่นล้านดอลลาร์ - Head Topics",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rQkRpNEpob3ZlNDM2UHVRSTVFS3EteXdUcnRJS3hRbDBfYWp6dGJnTkktelE2UUd3d0V5NzM4QmMzdkRTQ2FwdFY3bXctWTAyVGdEQlB4T0R4N2VnVjctbDBTUmZZMEtQRUMzdmtR?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 07:57:00 GMT",
+      "source": "Head Topics",
+      "description_original": "เปิดแผนพาณิชย์ปี’70 รุกตลาดจีน แก้โจทย์ขาดดุลการค้า 8.6 หมื่นล้านดอลลาร์&nbsp;&nbsp;Head Topics",
+      "is_priority_outlet": false,
+      "id": "7994a6a54375",
+      "title_en": "เปิดแผนพาณิชย์ปี’70 รุกตลาดจีน แก้โจทย์ขาดดุลการค้า 8.6 หมื่นล้านดอลลาร์ - Head Topics",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-28T13:46:11.246079+00:00"
+    },
+    {
       "title_original": "มองคนผ่านเลนส์พานั่งรถไฟจิ๋ว ชมสวนมะพร้าว ให้อาหารสัตว์ เที่ยวครบจบในที่เดียว - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FOXU1VXJvYklxQThwRGlSS3ZGZWJMbmg0TG9LU1dLM1hhU19mYXlMSHFLVFdFWURhb09TRi0zaTd4eldGb3pRa080Wmx5U0xQY2tPamhR?oc=5",
       "pub_date": "Sun, 27 Dec 2026 23:25:38 GMT",
@@ -7048,28 +7062,10 @@
         }
       ],
       "first_seen": "2026-08-27T15:58:05.876907+00:00"
-    },
-    {
-      "title_original": "\"พาณิชย์\" เดินหน้าตั้ง \"ล้งชุมชนมะพร้าวน้ำหอม\" ข่าวค่ำ วันที่ 27 สิงหาคม 2569 #NBT2HD - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDZzdmTGJKUmFCdjZ0d3JJM2dSQlF1V19lTkM5QTlPM2ZpRDdiODFQT0VqX1p1OVhwT1B3WFk4MGRaaF9LZmJIMEVjNzRjQWdObWktZXBR?oc=5",
-      "pub_date": "Thu, 27 Aug 2026 12:20:23 GMT",
-      "source": "YouTube",
-      "description_original": "\"พาณิชย์\" เดินหน้าตั้ง \"ล้งชุมชนมะพร้าวน้ำหอม\" ข่าวค่ำ วันที่ 27 สิงหาคม 2569 #NBT2HD&nbsp;&nbsp;YouTube",
-      "is_priority_outlet": false,
-      "id": "ca1f5d93268f",
-      "title_en": "\"พาณิชย์\" เดินหน้าตั้ง \"ล้งชุมชนมะพร้าวน้ำหอม\" ข่าวค่ำ วันที่ 27 สิงหาคม 2569 #NBT2HD - YouTube",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-27T15:58:05.876907+00:00"
     }
   ],
-  "last_updated": "2026-12-28T02:42:48.678217+00:00",
+  "last_updated": "2026-12-28T13:46:11.246079+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-12-08T16:03:24.191952+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-12-08T22:09:07.067308+00:00",
       "new_articles": 1
@@ -7304,6 +7300,10 @@
     },
     {
       "timestamp": "2026-12-28T02:42:48.678217+00:00",
+      "new_articles": 1
+    },
+    {
+      "timestamp": "2026-12-28T13:46:11.246079+00:00",
       "new_articles": 1
     }
   ]
