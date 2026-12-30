@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "title_original": "ARDA ใช้เทคโนโลยี DNA พลิกโฉมการปรับปรุงพันธุ์มะพร้าวไทย สู่มะพร้าวกะทิหอม “White Cloud” - thailandplus",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXQU4tR3gtbWRXV1pWMVlkaVk5bUs4SDZiR0tHUzNBWDhQTGt5SDkwUEFtcHZqQ0RPdzFDd3Naa2FZbThhM2xGdm41NF9PWWZsTG1tVm5adw?oc=5",
+      "pub_date": "Tue, 29 Dec 2026 13:09:09 GMT",
+      "source": "thailandplus",
+      "description_original": "ARDA ใช้เทคโนโลยี DNA พลิกโฉมการปรับปรุงพันธุ์มะพร้าวไทย สู่มะพร้าวกะทิหอม “White Cloud”&nbsp;&nbsp;thailandplus",
+      "is_priority_outlet": false,
+      "id": "4bbc78b61411",
+      "title_en": "ARDA ใช้เทคโนโลยี DNA พลิกโฉมการปรับปรุงพันธุ์มะพร้าวไทย สู่มะพร้าวกะทิหอม “White Cloud” - thailandplus",
+      "summary_en": "Translation unavailable",
+      "sentiment": "neutral",
+      "people_mentioned": [],
+      "first_seen": "2026-12-30T18:11:08.497604+00:00"
+    },
+    {
       "title_original": "เกษตร ผนึก สภาอุตสาหกรรม ลุยโมเดล Sandbox ปั้นมะพร้าวน้ำหอมไทยสู่ตลาดโลก - ข่าวสด",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CU0lEa2FJWE15eGJkNGVXdEVWWWFJZm5jYTZlZ1lSZHdMZ1AwWWI0NDZla1M4QV9fWHlqQlBwbU9zUTNHRkYyVmpOREFjMkdpcDJfV2pzbF9pZ1JBbXc?oc=5",
       "pub_date": "Wed, 30 Dec 2026 07:09:00 GMT",
@@ -7041,28 +7055,10 @@
       "sentiment": "neutral",
       "people_mentioned": [],
       "first_seen": "2026-08-30T15:06:49.493512+00:00"
-    },
-    {
-      "title_original": "มะพร้าวน้ำหอมปลูกกี่ปีได้กิน #มะพร้าวน้ำหอม #มะพร้าวน้ําหอมบ้านแพ้ว #มะพร้าวน้ําหอมต้นเตี้ย - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBubXFpblcxa1pleWxBcGVQWC1yOERUZmZEYTFMS3IxTmNUZFg3WXJLbVQ5YTkzU0lCbEJoLXlUS3gwcnFsbGtlZmx1cTFreUdwZEU1TA?oc=5",
-      "pub_date": "Sun, 30 Aug 2026 00:29:46 GMT",
-      "source": "YouTube",
-      "description_original": "มะพร้าวน้ำหอมปลูกกี่ปีได้กิน #มะพร้าวน้ำหอม #มะพร้าวน้ําหอมบ้านแพ้ว #มะพร้าวน้ําหอมต้นเตี้ย&nbsp;&nbsp;YouTube",
-      "is_priority_outlet": false,
-      "id": "08b8dc919489",
-      "title_en": "มะพร้าวน้ำหอมปลูกกี่ปีได้กิน #มะพร้าวน้ำหอม #มะพร้าวน้ําหอมบ้านแพ้ว #มะพร้าวน้ําหอมต้นเตี้ย - YouTube",
-      "summary_en": "Translation unavailable",
-      "sentiment": "neutral",
-      "people_mentioned": [],
-      "first_seen": "2026-08-30T10:10:04.413467+00:00"
     }
   ],
-  "last_updated": "2026-12-30T12:24:19.330044+00:00",
+  "last_updated": "2026-12-30T18:11:08.497604+00:00",
   "scan_history": [
-    {
-      "timestamp": "2026-12-11T03:59:43.873898+00:00",
-      "new_articles": 1
-    },
     {
       "timestamp": "2026-12-11T11:56:58.467728+00:00",
       "new_articles": 3
@@ -7298,6 +7294,10 @@
     {
       "timestamp": "2026-12-30T12:24:19.330044+00:00",
       "new_articles": 5
+    },
+    {
+      "timestamp": "2026-12-30T18:11:08.497604+00:00",
+      "new_articles": 1
     }
   ]
 }
